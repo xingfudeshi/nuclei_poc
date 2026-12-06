@@ -226537,6 +226537,7 @@
 ./poc_all/cve/CVE-2022-22965_20.yaml
 ./poc_all/cve/CVE-2022-22965_21.yaml
 ./poc_all/cve/CVE-2022-22965_22.yaml
+./poc_all/cve/CVE-2022-22965_23.yaml
 ./poc_all/cve/CVE-2022-22965_3.yaml
 ./poc_all/cve/CVE-2022-22965_4.yaml
 ./poc_all/cve/CVE-2022-22965_5.yaml
